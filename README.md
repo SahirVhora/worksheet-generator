@@ -5,6 +5,8 @@
 
 ---
 
+[**Create a worksheet**](https://sahirvhora.github.io/worksheet-generator/)
+
 ## ✨ What it does
 
 - Generates **fresh, unique worksheets** every time using Claude AI
